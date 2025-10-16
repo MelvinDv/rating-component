@@ -1,0 +1,114 @@
+body {
+    background-color: hsl(216, 12%, 8%);
+    margin: 0;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: hsl(213, 19%, 18%);
+    width: 340px;
+    padding: 32px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#card-thankyou {
+    display: none;
+}
+
+#card-thankyou > .card-content {
+    text-align: center;
+}
+
+.selected-rating {
+    margin-top: 24px;
+    justify-self: center;
+    font-family: "Overpass", sans-serif;
+    font-size: 14px;
+    width: fit-content;
+    background-color: hsla(216, 12%, 8%, 0.2);
+    color: hsl(25, 97%, 53%);
+    border-radius: 16px;
+    padding: 8px 16px;
+}
+
+.icon-container {
+    background-color: hsl(215, 19%, 25%);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.title {
+    color: white;
+    font-family: "Overpass", sans-serif;
+}
+
+.description {
+    color: hsl(217, 12%, 63%);
+    font-family: "Overpass", sans-serif;
+    text-align: justify;
+}
+
+.rating-buttons {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.rating-button {
+    background-color: hsl(215, 19%, 25%);
+    color: hsl(217, 12%, 63%);
+    border: none;
+    padding: 12px;
+    font-family: "Overpass", sans-serif;
+    font-weight: 700;
+    border-radius: 50%;
+    cursor: pointer;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 8px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.selected {
+    background-color: white;
+    color: #212121;
+}
+
+.rating-button:hover {
+    background-color: hsl(25, 97%, 53%);
+    color: #212121;
+}
+
+.submit-button {
+    background-color: hsl(25, 97%, 53%);
+    color: #212121;
+    border: none;
+    padding: 12px;
+    font-family: "Overpass", sans-serif;
+    font-weight: 700;
+    border-radius: 32px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: white;
+}
